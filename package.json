@@ -1,0 +1,13 @@
+{
+  "name": "ayubi-ittar-caps-mart",
+  "version": "1.0.0",
+  "description": "Ayubi Ittar & Caps Mart - E-commerce website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 3000",
+    "build": "echo 'No build step needed for static site'"
+  },
+  "keywords": ["ittar", "caps", "watches", "ecommerce"],
+  "author": "nofalayubi22-star",
+  "license": "MIT"
+}
